@@ -10,11 +10,9 @@ This project demonstrates a comprehensive data warehousing and analytics solutio
 ### Building the Data Warehouse (Data Engineering)
 
 #### Objective
-
 Develop a modern data warehouse using SQL Server to consolidate sales data, enabling analytical reporting and informed decision-making.
 
 #### Specifications
-
 - **Data Sources**: Import data from two source systems (ERP and CRM) provided as CSV files.
 - **Data Quality**: Cleanse and resolve data quality issues prior to analysis.
 - **Integration**: Combine both sources into a single, user-friendly data model designed for analytical queries.
@@ -26,17 +24,10 @@ Develop a modern data warehouse using SQL Server to consolidate sales data, enab
 ### BI: Analytics & Reporting (Data Analytics)
 
 #### Objective
----
-
-### BI: Analytics & Reporting (Data Analytics)
-
-#### Objective
 Develop SQL-based analytics to deliver detailed insights into:
 - **Customer Behavior**
 - **Product Performance**
 - **Sales Trends**
-
-
 
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.
 
@@ -44,9 +35,9 @@ These insights empower stakeholders with key business metrics, enabling strategi
 
 ## 🛡️ License
 
-This project is licensed under the [MIT License](https://www.google.com/search?q=LICENSE). You are free to use, modify, and share this project with proper attribution.
+This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
 
 ## 🌟 About Me
-Develop SQL-based analytics to deliver detailed insights into:
+```[cite: 1, 2]
 
-* **Customer Behavior**
+You can use the copy button in the top-right corner of the code block above to paste it straight into your GitHub repository.
